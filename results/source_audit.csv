@@ -1,0 +1,13 @@
+location,source_rows,exact_overlap_matches,shared_location,usable_external_sessions
+ASK,6372,0,False,6371
+BAR,1969,0,False,1969
+BAR_2,1028,0,False,1027
+BER,308,0,False,308
+BOD,508,0,False,508
+KRO,492,0,False,492
+OSL_1,464,0,False,464
+OSL_2,127,0,False,123
+OSL_S,9757,0,False,9754
+OSL_T,5478,0,False,5475
+TRO,2168,0,False,2166
+TRO_R,6706,6679,True,0

@@ -1,0 +1,11 @@
+garage_cap_kw,policy,test_sessions,missed_targets,undelivered_kwh
+7.2,Exclude current user from reference,8643,2089,20831.31299999999
+7.2,Minimum group 10,8643,2085,20794.79299999999
+7.2,Minimum group 40,8643,2085,20805.53699999999
+7.2,Reference weight 20,8643,2061,20889.75499999999
+7.2,Reference weight 5,8643,2104,20808.72499999999
+14.4,Exclude current user from reference,8643,418,2602.074999999997
+14.4,Minimum group 10,8643,419,2607.3239999999973
+14.4,Minimum group 40,8643,419,2607.3239999999973
+14.4,Reference weight 20,8643,419,2631.8379999999975
+14.4,Reference weight 5,8643,422,2527.5779999999972

@@ -1,0 +1,3 @@
+garage_cap_kw,earliest_departure_gap_kwh,expected_benefit_gap_kwh,gap_closed_kwh,percent_of_earliest_departure_gap_closed
+7.2,4508.57,4450.238999999994,58.33100000000559,1.2937805113374217
+14.4,2022.4279999999994,1666.637999999999,355.7900000000004,17.59222083555017

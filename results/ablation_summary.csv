@@ -1,0 +1,11 @@
+garage_cap_kw,policy,test_sessions,missed_targets,undelivered_kwh
+7.2,All garage arrivals,8643,2092,20764.99799999999
+7.2,Arrival-order ties,8643,2086,20792.70099999999
+7.2,Expected benefit,8643,2085,20794.43699999999
+7.2,Garage history only,8643,1980,21891.26399999999
+7.2,Unconditional probabilities,8643,2041,21187.542999999987
+14.4,All garage arrivals,8643,416,2508.5559999999973
+14.4,Arrival-order ties,8643,419,2606.9609999999975
+14.4,Expected benefit,8643,419,2607.3239999999973
+14.4,Garage history only,8643,459,3216.2409999999977
+14.4,Unconditional probabilities,8643,409,2729.7179999999967

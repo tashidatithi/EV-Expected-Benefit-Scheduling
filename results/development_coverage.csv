@@ -1,0 +1,25 @@
+garage_id,training_sessions,later_arrivals,cohort
+AdA1,26,70,Lower-history garages
+AdA6,63,88,Stage 3 garages
+AdO1,399,185,Stage 3 garages
+AdO3,268,110,Stage 3 garages
+AsO10,90,160,Stage 3 garages
+AsO2,475,188,Stage 3 garages
+AsO4,20,81,Lower-history garages
+AsO6,0,39,Outside evaluation
+AsO8,13,90,Lower-history garages
+Bl2,1557,673,Bl2 development
+Bl7,9,10,Outside evaluation
+MS1,85,183,Stage 3 garages
+MS11,0,13,Outside evaluation
+MS22,65,117,Stage 3 garages
+NR1,61,160,Stage 3 garages
+Ris,0,99,Outside evaluation
+SR14,59,46,Stage 3 garages
+SR2,109,100,Stage 3 garages
+SR4,0,8,Outside evaluation
+UT1,33,132,Lower-history garages
+UT15,51,116,Stage 3 garages
+UT2,0,28,Outside evaluation
+UT7,86,222,Stage 3 garages
+UT9,326,88,Stage 3 garages

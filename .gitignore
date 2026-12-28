@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+EV_revision_*/
+EV_revision_*.zip
+Dataset1_charging_reports.csv
+jbks2rcwyj-1.zip
+upload/
+
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pem
+*.key
+*.zip

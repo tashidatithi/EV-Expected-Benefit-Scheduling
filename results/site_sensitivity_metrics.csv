@@ -1,0 +1,529 @@
+location,garage_cap_kw,request_multiplier,policy,test_sessions,missed_targets,missed_rate_feasible,undelivered_kwh,peak_kw
+ASK,7.2,0.8,"First-come, first-served",1925,363,346,1480.5759999999996,7.2
+ASK,7.2,0.8,Earliest estimated departure,1925,277,260,1327.696,7.2
+ASK,7.2,0.8,Shortest remaining charge,1925,116,99,1375.1519999999991,7.2
+ASK,7.2,0.8,Expected benefit,1925,249,232,1332.4559999999994,7.2
+ASK,14.4,0.8,"First-come, first-served",1925,99,82,205.20000000000005,14.4
+ASK,14.4,0.8,Earliest estimated departure,1925,66,49,167.976,14.4
+ASK,14.4,0.8,Shortest remaining charge,1925,29,12,132.95199999999994,14.4
+ASK,14.4,0.8,Expected benefit,1925,37,20,109.93599999999994,14.4
+ASK,21.6,0.8,"First-come, first-served",1925,38,21,49.16000000000001,21.6
+ASK,21.6,0.8,Earliest estimated departure,1925,27,10,45.88800000000001,21.6
+ASK,21.6,0.8,Shortest remaining charge,1925,21,4,38.59199999999997,21.6
+ASK,21.6,0.8,Expected benefit,1925,23,6,33.57599999999999,21.6
+ASK,28.8,0.8,"First-come, first-served",1925,23,6,27.592,28.8
+ASK,28.8,0.8,Earliest estimated departure,1925,19,2,26.296,28.8
+ASK,28.8,0.8,Shortest remaining charge,1925,18,1,22.664,28.8
+ASK,28.8,0.8,Expected benefit,1925,17,0,22.232,28.8
+ASK,7.2,1.0,"First-come, first-served",1925,534,505,3428.349999999999,7.2
+ASK,7.2,1.0,Earliest estimated departure,1925,457,428,3255.0899999999983,7.2
+ASK,7.2,1.0,Shortest remaining charge,1925,224,195,3528.249999999998,7.2
+ASK,7.2,1.0,Expected benefit,1925,405,376,3245.539999999998,7.2
+ASK,14.4,1.0,"First-come, first-served",1925,156,127,481.98999999999967,14.4
+ASK,14.4,1.0,Earliest estimated departure,1925,101,72,394.96999999999974,14.4
+ASK,14.4,1.0,Shortest remaining charge,1925,58,29,407.3899999999992,14.4
+ASK,14.4,1.0,Expected benefit,1925,71,42,336.6899999999997,14.4
+ASK,21.6,1.0,"First-come, first-served",1925,64,35,152.6999999999999,21.6
+ASK,21.6,1.0,Earliest estimated departure,1925,49,20,145.3599999999999,21.6
+ASK,21.6,1.0,Shortest remaining charge,1925,35,6,160.39999999999984,21.6
+ASK,21.6,1.0,Expected benefit,1925,44,15,165.0999999999998,21.6
+ASK,28.8,1.0,"First-come, first-served",1925,43,14,101.04999999999991,28.8
+ASK,28.8,1.0,Earliest estimated departure,1925,33,4,94.62999999999991,28.8
+ASK,28.8,1.0,Shortest remaining charge,1925,30,1,99.99999999999987,28.8
+ASK,28.8,1.0,Expected benefit,1925,32,3,95.24999999999989,28.8
+ASK,7.2,1.2,"First-come, first-served",1925,736,643,6129.527999999998,7.2
+ASK,7.2,1.2,Earliest estimated departure,1925,631,538,5944.151999999998,7.2
+ASK,7.2,1.2,Shortest remaining charge,1925,339,246,6166.451999999998,7.2
+ASK,7.2,1.2,Expected benefit,1925,581,488,5871.623999999997,7.2
+ASK,14.4,1.2,"First-come, first-served",1925,266,173,1114.2599999999986,14.4
+ASK,14.4,1.2,Earliest estimated departure,1925,199,106,904.9319999999987,14.4
+ASK,14.4,1.2,Shortest remaining charge,1925,133,40,1100.411999999998,14.4
+ASK,14.4,1.2,Expected benefit,1925,164,71,825.6599999999987,14.4
+ASK,21.6,1.2,"First-come, first-served",1925,147,54,398.4359999999993,21.6
+ASK,21.6,1.2,Earliest estimated departure,1925,123,30,389.3039999999993,21.6
+ASK,21.6,1.2,Shortest remaining charge,1925,105,12,417.047999999999,21.6
+ASK,21.6,1.2,Expected benefit,1925,105,12,406.61999999999927,21.6
+ASK,28.8,1.2,"First-come, first-served",1925,117,24,300.2399999999994,28.8
+ASK,28.8,1.2,Earliest estimated departure,1925,101,8,287.74799999999937,28.8
+ASK,28.8,1.2,Shortest remaining charge,1925,96,3,312.40799999999933,28.8
+ASK,28.8,1.2,Expected benefit,1925,97,4,314.9879999999994,28.8
+BAR,7.2,0.8,"First-come, first-served",592,14,14,31.760000000000005,7.2
+BAR,7.2,0.8,Earliest estimated departure,592,4,4,9.184000000000001,7.2
+BAR,7.2,0.8,Shortest remaining charge,592,5,5,10.344000000000005,7.2
+BAR,7.2,0.8,Expected benefit,592,2,2,3.520000000000006,7.2
+BAR,14.4,0.8,"First-come, first-served",592,0,0,0.0,14.4
+BAR,14.4,0.8,Earliest estimated departure,592,0,0,0.0,14.4
+BAR,14.4,0.8,Shortest remaining charge,592,0,0,0.0,14.4
+BAR,14.4,0.8,Expected benefit,592,0,0,0.0,14.4
+BAR,21.6,0.8,"First-come, first-served",592,0,0,0.0,21.6
+BAR,21.6,0.8,Earliest estimated departure,592,0,0,0.0,21.6
+BAR,21.6,0.8,Shortest remaining charge,592,0,0,0.0,21.6
+BAR,21.6,0.8,Expected benefit,592,0,0,0.0,21.6
+BAR,28.8,0.8,"First-come, first-served",592,0,0,0.0,28.8
+BAR,28.8,0.8,Earliest estimated departure,592,0,0,0.0,28.8
+BAR,28.8,0.8,Shortest remaining charge,592,0,0,0.0,28.8
+BAR,28.8,0.8,Expected benefit,592,0,0,0.0,28.8
+BAR,7.2,1.0,"First-come, first-served",592,27,20,95.91999999999997,7.2
+BAR,7.2,1.0,Earliest estimated departure,592,15,8,18.03,7.2
+BAR,7.2,1.0,Shortest remaining charge,592,15,8,62.60999999999993,7.2
+BAR,7.2,1.0,Expected benefit,592,11,4,28.049999999999976,7.2
+BAR,14.4,1.0,"First-come, first-served",592,9,2,4.459999999999997,14.4
+BAR,14.4,1.0,Earliest estimated departure,592,7,0,1.019999999999997,14.4
+BAR,14.4,1.0,Shortest remaining charge,592,7,0,3.0099999999999967,14.4
+BAR,14.4,1.0,Expected benefit,592,7,0,1.6199999999999966,14.4
+BAR,21.6,1.0,"First-come, first-served",592,7,0,1.019999999999997,21.6
+BAR,21.6,1.0,Earliest estimated departure,592,7,0,1.019999999999997,21.6
+BAR,21.6,1.0,Shortest remaining charge,592,7,0,1.019999999999997,21.6
+BAR,21.6,1.0,Expected benefit,592,7,0,1.019999999999997,21.6
+BAR,28.8,1.0,"First-come, first-served",592,7,0,1.019999999999997,28.8
+BAR,28.8,1.0,Earliest estimated departure,592,7,0,1.019999999999997,28.8
+BAR,28.8,1.0,Shortest remaining charge,592,7,0,1.019999999999997,28.8
+BAR,28.8,1.0,Expected benefit,592,7,0,1.019999999999997,28.8
+BAR,7.2,1.2,"First-come, first-served",592,44,24,229.5839999999999,7.2
+BAR,7.2,1.2,Earliest estimated departure,592,38,18,107.81999999999981,7.2
+BAR,7.2,1.2,Shortest remaining charge,592,30,10,155.1479999999998,7.2
+BAR,7.2,1.2,Expected benefit,592,32,12,107.63999999999973,7.2
+BAR,14.4,1.2,"First-come, first-served",592,25,5,34.51199999999998,14.4
+BAR,14.4,1.2,Earliest estimated departure,592,22,2,25.559999999999977,14.4
+BAR,14.4,1.2,Shortest remaining charge,592,20,0,26.67599999999998,14.4
+BAR,14.4,1.2,Expected benefit,592,20,0,23.30399999999998,14.4
+BAR,21.6,1.2,"First-come, first-served",592,20,0,23.30399999999998,21.6
+BAR,21.6,1.2,Earliest estimated departure,592,20,0,23.30399999999998,21.6
+BAR,21.6,1.2,Shortest remaining charge,592,20,0,23.30399999999998,21.6
+BAR,21.6,1.2,Expected benefit,592,20,0,23.30399999999998,21.6
+BAR,28.8,1.2,"First-come, first-served",592,20,0,23.30399999999998,28.8
+BAR,28.8,1.2,Earliest estimated departure,592,20,0,23.30399999999998,28.8
+BAR,28.8,1.2,Shortest remaining charge,592,20,0,23.30399999999998,28.8
+BAR,28.8,1.2,Expected benefit,592,20,0,23.30399999999998,28.8
+BAR_2,7.2,0.8,"First-come, first-served",310,3,2,15.72000000000001,7.2
+BAR_2,7.2,0.8,Earliest estimated departure,310,6,5,35.73600000000001,7.2
+BAR_2,7.2,0.8,Shortest remaining charge,310,3,2,21.775999999999968,7.2
+BAR_2,7.2,0.8,Expected benefit,310,5,4,32.44800000000001,7.2
+BAR_2,14.4,0.8,"First-come, first-served",310,1,0,3.600000000000006,14.4
+BAR_2,14.4,0.8,Earliest estimated departure,310,2,1,8.80000000000001,14.4
+BAR_2,14.4,0.8,Shortest remaining charge,310,1,0,3.600000000000006,14.4
+BAR_2,14.4,0.8,Expected benefit,310,1,0,3.600000000000006,14.4
+BAR_2,21.6,0.8,"First-come, first-served",310,1,0,3.600000000000006,21.6
+BAR_2,21.6,0.8,Earliest estimated departure,310,1,0,3.600000000000006,21.6
+BAR_2,21.6,0.8,Shortest remaining charge,310,1,0,3.600000000000006,21.6
+BAR_2,21.6,0.8,Expected benefit,310,1,0,3.600000000000006,21.6
+BAR_2,28.8,0.8,"First-come, first-served",310,1,0,3.600000000000006,28.8
+BAR_2,28.8,0.8,Earliest estimated departure,310,1,0,3.600000000000006,28.8
+BAR_2,28.8,0.8,Shortest remaining charge,310,1,0,3.600000000000006,28.8
+BAR_2,28.8,0.8,Expected benefit,310,1,0,3.600000000000006,28.8
+BAR_2,7.2,1.0,"First-come, first-served",310,14,3,60.24999999999982,7.2
+BAR_2,7.2,1.0,Earliest estimated departure,310,16,5,84.54999999999987,7.2
+BAR_2,7.2,1.0,Shortest remaining charge,310,14,3,82.73999999999982,7.2
+BAR_2,7.2,1.0,Expected benefit,310,16,5,83.60999999999979,7.2
+BAR_2,14.4,1.0,"First-come, first-served",310,11,0,31.029999999999905,14.4
+BAR_2,14.4,1.0,Earliest estimated departure,310,12,1,45.47999999999991,14.4
+BAR_2,14.4,1.0,Shortest remaining charge,310,11,0,31.029999999999905,14.4
+BAR_2,14.4,1.0,Expected benefit,310,12,1,39.62999999999991,14.4
+BAR_2,21.6,1.0,"First-come, first-served",310,11,0,31.029999999999905,21.6
+BAR_2,21.6,1.0,Earliest estimated departure,310,11,0,31.029999999999905,21.6
+BAR_2,21.6,1.0,Shortest remaining charge,310,11,0,31.029999999999905,21.6
+BAR_2,21.6,1.0,Expected benefit,310,11,0,31.029999999999905,21.6
+BAR_2,28.8,1.0,"First-come, first-served",310,11,0,31.029999999999905,28.8
+BAR_2,28.8,1.0,Earliest estimated departure,310,11,0,31.029999999999905,28.8
+BAR_2,28.8,1.0,Shortest remaining charge,310,11,0,31.029999999999905,28.8
+BAR_2,28.8,1.0,Expected benefit,310,11,0,31.029999999999905,28.8
+BAR_2,7.2,1.2,"First-come, first-served",310,38,8,199.2119999999993,7.2
+BAR_2,7.2,1.2,Earliest estimated departure,310,36,6,193.4999999999995,7.2
+BAR_2,7.2,1.2,Shortest remaining charge,310,36,6,227.29199999999935,7.2
+BAR_2,7.2,1.2,Expected benefit,310,37,7,196.35599999999937,7.2
+BAR_2,14.4,1.2,"First-come, first-served",310,31,1,114.14399999999958,14.4
+BAR_2,14.4,1.2,Earliest estimated departure,310,31,1,128.93999999999969,14.4
+BAR_2,14.4,1.2,Shortest remaining charge,310,31,1,114.14399999999958,14.4
+BAR_2,14.4,1.2,Expected benefit,310,31,1,110.0279999999996,14.4
+BAR_2,21.6,1.2,"First-come, first-served",310,30,0,109.28399999999968,21.6
+BAR_2,21.6,1.2,Earliest estimated departure,310,30,0,109.28399999999968,21.6
+BAR_2,21.6,1.2,Shortest remaining charge,310,30,0,109.28399999999968,21.6
+BAR_2,21.6,1.2,Expected benefit,310,30,0,109.28399999999968,21.6
+BAR_2,28.8,1.2,"First-come, first-served",310,30,0,109.28399999999968,28.8
+BAR_2,28.8,1.2,Earliest estimated departure,310,30,0,109.28399999999968,28.8
+BAR_2,28.8,1.2,Shortest remaining charge,310,30,0,109.28399999999968,28.8
+BAR_2,28.8,1.2,Expected benefit,310,30,0,109.28399999999968,28.8
+BER,7.2,0.8,"First-come, first-served",96,3,3,9.8,7.2
+BER,7.2,0.8,Earliest estimated departure,96,0,0,0.0,7.2
+BER,7.2,0.8,Shortest remaining charge,96,0,0,0.0,7.2
+BER,7.2,0.8,Expected benefit,96,1,1,0.8079999999999999,7.2
+BER,14.4,0.8,"First-come, first-served",96,1,1,1.7680000000000002,14.4
+BER,14.4,0.8,Earliest estimated departure,96,0,0,0.0,14.4
+BER,14.4,0.8,Shortest remaining charge,96,0,0,0.0,14.4
+BER,14.4,0.8,Expected benefit,96,0,0,0.0,14.4
+BER,21.6,0.8,"First-come, first-served",96,0,0,0.0,21.6
+BER,21.6,0.8,Earliest estimated departure,96,0,0,0.0,21.6
+BER,21.6,0.8,Shortest remaining charge,96,0,0,0.0,21.6
+BER,21.6,0.8,Expected benefit,96,0,0,0.0,21.6
+BER,28.8,0.8,"First-come, first-served",96,0,0,0.0,21.6
+BER,28.8,0.8,Earliest estimated departure,96,0,0,0.0,21.6
+BER,28.8,0.8,Shortest remaining charge,96,0,0,0.0,21.6
+BER,28.8,0.8,Expected benefit,96,0,0,0.0,21.6
+BER,7.2,1.0,"First-come, first-served",96,3,3,12.25,7.2
+BER,7.2,1.0,Earliest estimated departure,96,1,1,3.2800000000000002,7.2
+BER,7.2,1.0,Shortest remaining charge,96,0,0,0.0,7.2
+BER,7.2,1.0,Expected benefit,96,2,2,3.0600000000000005,7.2
+BER,14.4,1.0,"First-come, first-served",96,2,2,6.090000000000002,14.4
+BER,14.4,1.0,Earliest estimated departure,96,0,0,0.0,14.4
+BER,14.4,1.0,Shortest remaining charge,96,0,0,0.0,14.4
+BER,14.4,1.0,Expected benefit,96,0,0,0.0,14.4
+BER,21.6,1.0,"First-come, first-served",96,0,0,0.0,21.6
+BER,21.6,1.0,Earliest estimated departure,96,0,0,0.0,21.6
+BER,21.6,1.0,Shortest remaining charge,96,0,0,0.0,21.6
+BER,21.6,1.0,Expected benefit,96,0,0,0.0,21.6
+BER,28.8,1.0,"First-come, first-served",96,0,0,0.0,21.6
+BER,28.8,1.0,Earliest estimated departure,96,0,0,0.0,21.6
+BER,28.8,1.0,Shortest remaining charge,96,0,0,0.0,21.6
+BER,28.8,1.0,Expected benefit,96,0,0,0.0,21.6
+BER,7.2,1.2,"First-come, first-served",96,5,5,21.432000000000006,7.2
+BER,7.2,1.2,Earliest estimated departure,96,1,1,7.584000000000001,7.2
+BER,7.2,1.2,Shortest remaining charge,96,0,0,0.0,7.2
+BER,7.2,1.2,Expected benefit,96,1,1,4.236000000000002,7.2
+BER,14.4,1.2,"First-come, first-served",96,2,2,10.956000000000001,14.4
+BER,14.4,1.2,Earliest estimated departure,96,0,0,0.0,14.4
+BER,14.4,1.2,Shortest remaining charge,96,0,0,0.0,14.4
+BER,14.4,1.2,Expected benefit,96,0,0,0.0,14.4
+BER,21.6,1.2,"First-come, first-served",96,0,0,0.0,21.6
+BER,21.6,1.2,Earliest estimated departure,96,0,0,0.0,21.6
+BER,21.6,1.2,Shortest remaining charge,96,0,0,0.0,21.6
+BER,21.6,1.2,Expected benefit,96,0,0,0.0,21.6
+BER,28.8,1.2,"First-come, first-served",96,0,0,0.0,28.8
+BER,28.8,1.2,Earliest estimated departure,96,0,0,0.0,28.8
+BER,28.8,1.2,Shortest remaining charge,96,0,0,0.0,28.8
+BER,28.8,1.2,Expected benefit,96,0,0,0.0,28.8
+BOD,7.2,0.8,"First-come, first-served",153,11,0,13.431999999999999,7.2
+BOD,7.2,0.8,Earliest estimated departure,153,11,0,13.431999999999999,7.2
+BOD,7.2,0.8,Shortest remaining charge,153,11,0,13.431999999999999,7.2
+BOD,7.2,0.8,Expected benefit,153,11,0,13.431999999999999,7.2
+BOD,14.4,0.8,"First-come, first-served",153,11,0,13.431999999999999,14.4
+BOD,14.4,0.8,Earliest estimated departure,153,11,0,13.431999999999999,14.4
+BOD,14.4,0.8,Shortest remaining charge,153,11,0,13.431999999999999,14.4
+BOD,14.4,0.8,Expected benefit,153,11,0,13.431999999999999,14.4
+BOD,21.6,0.8,"First-come, first-served",153,11,0,13.431999999999999,14.4
+BOD,21.6,0.8,Earliest estimated departure,153,11,0,13.431999999999999,14.4
+BOD,21.6,0.8,Shortest remaining charge,153,11,0,13.431999999999999,14.4
+BOD,21.6,0.8,Expected benefit,153,11,0,13.431999999999999,14.4
+BOD,28.8,0.8,"First-come, first-served",153,11,0,13.431999999999999,14.4
+BOD,28.8,0.8,Earliest estimated departure,153,11,0,13.431999999999999,14.4
+BOD,28.8,0.8,Shortest remaining charge,153,11,0,13.431999999999999,14.4
+BOD,28.8,0.8,Expected benefit,153,11,0,13.431999999999999,14.4
+BOD,7.2,1.0,"First-come, first-served",153,15,0,52.259999999999906,7.2
+BOD,7.2,1.0,Earliest estimated departure,153,15,0,52.259999999999906,7.2
+BOD,7.2,1.0,Shortest remaining charge,153,16,1,54.09999999999991,7.2
+BOD,7.2,1.0,Expected benefit,153,16,1,54.09999999999991,7.2
+BOD,14.4,1.0,"First-come, first-served",153,15,0,52.259999999999906,14.4
+BOD,14.4,1.0,Earliest estimated departure,153,15,0,52.259999999999906,14.4
+BOD,14.4,1.0,Shortest remaining charge,153,15,0,52.259999999999906,14.4
+BOD,14.4,1.0,Expected benefit,153,15,0,52.259999999999906,14.4
+BOD,21.6,1.0,"First-come, first-served",153,15,0,52.259999999999906,14.4
+BOD,21.6,1.0,Earliest estimated departure,153,15,0,52.259999999999906,14.4
+BOD,21.6,1.0,Shortest remaining charge,153,15,0,52.259999999999906,14.4
+BOD,21.6,1.0,Expected benefit,153,15,0,52.259999999999906,14.4
+BOD,28.8,1.0,"First-come, first-served",153,15,0,52.259999999999906,14.4
+BOD,28.8,1.0,Earliest estimated departure,153,15,0,52.259999999999906,14.4
+BOD,28.8,1.0,Shortest remaining charge,153,15,0,52.259999999999906,14.4
+BOD,28.8,1.0,Expected benefit,153,15,0,52.259999999999906,14.4
+BOD,7.2,1.2,"First-come, first-served",153,22,1,108.37199999999999,7.2
+BOD,7.2,1.2,Earliest estimated departure,153,22,1,107.1,7.2
+BOD,7.2,1.2,Shortest remaining charge,153,23,2,113.05199999999996,7.2
+BOD,7.2,1.2,Expected benefit,153,24,3,113.93999999999997,7.2
+BOD,14.4,1.2,"First-come, first-served",153,21,0,106.21199999999999,14.4
+BOD,14.4,1.2,Earliest estimated departure,153,21,0,106.21199999999999,14.4
+BOD,14.4,1.2,Shortest remaining charge,153,21,0,106.21199999999999,14.4
+BOD,14.4,1.2,Expected benefit,153,21,0,106.21199999999999,14.4
+BOD,21.6,1.2,"First-come, first-served",153,21,0,106.21199999999999,14.4
+BOD,21.6,1.2,Earliest estimated departure,153,21,0,106.21199999999999,14.4
+BOD,21.6,1.2,Shortest remaining charge,153,21,0,106.21199999999999,14.4
+BOD,21.6,1.2,Expected benefit,153,21,0,106.21199999999999,14.4
+BOD,28.8,1.2,"First-come, first-served",153,21,0,106.21199999999999,14.4
+BOD,28.8,1.2,Earliest estimated departure,153,21,0,106.21199999999999,14.4
+BOD,28.8,1.2,Shortest remaining charge,153,21,0,106.21199999999999,14.4
+BOD,28.8,1.2,Expected benefit,153,21,0,106.21199999999999,14.4
+KRO,7.2,0.8,"First-come, first-served",149,18,6,131.19279999999844,7.2
+KRO,7.2,0.8,Earliest estimated departure,149,19,7,107.73400000000302,7.2
+KRO,7.2,0.8,Shortest remaining charge,149,14,2,114.5452000000011,7.2
+KRO,7.2,0.8,Expected benefit,149,20,8,88.42200000000062,7.2
+KRO,14.4,0.8,"First-come, first-served",149,12,0,33.37720000000003,14.4
+KRO,14.4,0.8,Earliest estimated departure,149,14,2,25.154799999998506,14.4
+KRO,14.4,0.8,Shortest remaining charge,149,12,0,26.99520000000003,14.4
+KRO,14.4,0.8,Expected benefit,149,13,1,24.95000000000003,14.4
+KRO,21.6,0.8,"First-come, first-served",149,12,0,24.560000000000777,21.6
+KRO,21.6,0.8,Earliest estimated departure,149,12,0,24.153200000000034,21.6
+KRO,21.6,0.8,Shortest remaining charge,149,12,0,24.560000000000777,21.6
+KRO,21.6,0.8,Expected benefit,149,12,0,24.153200000000034,21.6
+KRO,28.8,0.8,"First-come, first-served",149,12,0,24.15320000000003,28.8
+KRO,28.8,0.8,Earliest estimated departure,149,12,0,24.15320000000003,28.8
+KRO,28.8,0.8,Shortest remaining charge,149,12,0,24.15320000000003,28.8
+KRO,28.8,0.8,Expected benefit,149,12,0,24.15320000000003,28.8
+KRO,7.2,1.0,"First-come, first-served",149,22,10,246.46699999999967,7.2
+KRO,7.2,1.0,Earliest estimated departure,149,23,11,200.45799999999988,7.2
+KRO,7.2,1.0,Shortest remaining charge,149,19,7,240.7239999999997,7.2
+KRO,7.2,1.0,Expected benefit,149,24,12,193.3269999999997,7.2
+KRO,14.4,1.0,"First-come, first-served",149,12,0,74.85999999999999,14.4
+KRO,14.4,1.0,Earliest estimated departure,149,16,4,93.10399999999993,14.4
+KRO,14.4,1.0,Shortest remaining charge,149,13,1,90.11799999999991,14.4
+KRO,14.4,1.0,Expected benefit,149,15,3,81.89399999999989,14.4
+KRO,21.6,1.0,"First-come, first-served",149,12,0,66.33199999999998,21.6
+KRO,21.6,1.0,Earliest estimated departure,149,13,1,65.96099999999998,21.6
+KRO,21.6,1.0,Shortest remaining charge,149,12,0,66.33199999999998,21.6
+KRO,21.6,1.0,Expected benefit,149,12,0,67.52799999999998,21.6
+KRO,28.8,1.0,"First-come, first-served",149,12,0,64.68599999999998,28.8
+KRO,28.8,1.0,Earliest estimated departure,149,12,0,64.68599999999998,28.8
+KRO,28.8,1.0,Shortest remaining charge,149,12,0,64.68599999999998,28.8
+KRO,28.8,1.0,Expected benefit,149,12,0,65.32399999999998,28.8
+KRO,7.2,1.2,"First-come, first-served",149,28,9,433.77320000000475,7.2
+KRO,7.2,1.2,Earliest estimated departure,149,31,12,359.76200000000046,7.2
+KRO,7.2,1.2,Shortest remaining charge,149,28,9,425.5280000000026,7.2
+KRO,7.2,1.2,Expected benefit,149,32,13,352.0931999999996,7.2
+KRO,14.4,1.2,"First-come, first-served",149,22,3,157.76600000000025,14.4
+KRO,14.4,1.2,Earliest estimated departure,149,21,2,176.2104000000019,14.4
+KRO,14.4,1.2,Shortest remaining charge,149,20,1,170.8199999999989,14.4
+KRO,14.4,1.2,Expected benefit,149,21,2,159.86600000000098,14.4
+KRO,21.6,1.2,"First-come, first-served",149,19,0,123.51919999999966,21.6
+KRO,21.6,1.2,Earliest estimated departure,149,21,2,133.4464000000018,21.6
+KRO,21.6,1.2,Shortest remaining charge,149,20,1,126.89760000000032,21.6
+KRO,21.6,1.2,Expected benefit,149,19,0,122.42519999999965,21.6
+KRO,28.8,1.2,"First-come, first-served",149,19,0,119.58319999999966,28.8
+KRO,28.8,1.2,Earliest estimated departure,149,19,0,119.58319999999966,28.8
+KRO,28.8,1.2,Shortest remaining charge,149,19,0,119.58319999999966,28.8
+KRO,28.8,1.2,Expected benefit,149,19,0,119.58319999999966,28.8
+OSL_1,7.2,0.8,"First-come, first-served",143,12,3,31.479999999999883,7.2
+OSL_1,7.2,0.8,Earliest estimated departure,143,12,3,18.49599999999988,7.2
+OSL_1,7.2,0.8,Shortest remaining charge,143,9,0,23.039999999999885,7.2
+OSL_1,7.2,0.8,Expected benefit,143,10,1,16.423999999999886,7.2
+OSL_1,14.4,0.8,"First-come, first-served",143,10,1,9.151999999999884,14.4
+OSL_1,14.4,0.8,Earliest estimated departure,143,9,0,7.527999999999884,14.4
+OSL_1,14.4,0.8,Shortest remaining charge,143,9,0,7.527999999999884,14.4
+OSL_1,14.4,0.8,Expected benefit,143,9,0,7.527999999999884,14.4
+OSL_1,21.6,0.8,"First-come, first-served",143,9,0,7.527999999999884,21.6
+OSL_1,21.6,0.8,Earliest estimated departure,143,9,0,7.527999999999884,21.6
+OSL_1,21.6,0.8,Shortest remaining charge,143,9,0,7.527999999999884,21.6
+OSL_1,21.6,0.8,Expected benefit,143,9,0,7.527999999999884,21.6
+OSL_1,28.8,0.8,"First-come, first-served",143,9,0,7.527999999999884,21.6
+OSL_1,28.8,0.8,Earliest estimated departure,143,9,0,7.527999999999884,21.6
+OSL_1,28.8,0.8,Shortest remaining charge,143,9,0,7.527999999999884,21.6
+OSL_1,28.8,0.8,Expected benefit,143,9,0,7.527999999999884,21.6
+OSL_1,7.2,1.0,"First-come, first-served",143,17,3,89.75999999999968,7.2
+OSL_1,7.2,1.0,Earliest estimated departure,143,17,3,76.83999999999969,7.2
+OSL_1,7.2,1.0,Shortest remaining charge,143,14,0,82.27999999999969,7.2
+OSL_1,7.2,1.0,Expected benefit,143,17,3,85.29999999999961,7.2
+OSL_1,14.4,1.0,"First-come, first-served",143,15,1,64.74999999999969,14.4
+OSL_1,14.4,1.0,Earliest estimated departure,143,14,0,62.49999999999969,14.4
+OSL_1,14.4,1.0,Shortest remaining charge,143,14,0,62.49999999999969,14.4
+OSL_1,14.4,1.0,Expected benefit,143,14,0,62.49999999999969,14.4
+OSL_1,21.6,1.0,"First-come, first-served",143,14,0,62.49999999999969,21.6
+OSL_1,21.6,1.0,Earliest estimated departure,143,14,0,62.49999999999969,21.6
+OSL_1,21.6,1.0,Shortest remaining charge,143,14,0,62.49999999999969,21.6
+OSL_1,21.6,1.0,Expected benefit,143,14,0,62.49999999999969,21.6
+OSL_1,28.8,1.0,"First-come, first-served",143,14,0,62.49999999999969,28.8
+OSL_1,28.8,1.0,Earliest estimated departure,143,14,0,62.49999999999969,28.8
+OSL_1,28.8,1.0,Shortest remaining charge,143,14,0,62.49999999999969,28.8
+OSL_1,28.8,1.0,Expected benefit,143,14,0,62.49999999999969,28.8
+OSL_1,7.2,1.2,"First-come, first-served",143,25,4,208.35599999999914,7.2
+OSL_1,7.2,1.2,Earliest estimated departure,143,27,6,191.49599999999924,7.2
+OSL_1,7.2,1.2,Shortest remaining charge,143,24,3,216.88799999999924,7.2
+OSL_1,7.2,1.2,Expected benefit,143,24,3,208.07999999999913,7.2
+OSL_1,14.4,1.2,"First-come, first-served",143,22,1,154.09199999999925,14.4
+OSL_1,14.4,1.2,Earliest estimated departure,143,21,0,151.39199999999926,14.4
+OSL_1,14.4,1.2,Shortest remaining charge,143,21,0,151.39199999999926,14.4
+OSL_1,14.4,1.2,Expected benefit,143,21,0,151.39199999999926,14.4
+OSL_1,21.6,1.2,"First-come, first-served",143,21,0,151.39199999999926,21.6
+OSL_1,21.6,1.2,Earliest estimated departure,143,21,0,151.39199999999926,21.6
+OSL_1,21.6,1.2,Shortest remaining charge,143,21,0,151.39199999999926,21.6
+OSL_1,21.6,1.2,Expected benefit,143,21,0,151.39199999999926,21.6
+OSL_1,28.8,1.2,"First-come, first-served",143,21,0,151.39199999999926,28.8
+OSL_1,28.8,1.2,Earliest estimated departure,143,21,0,151.39199999999926,28.8
+OSL_1,28.8,1.2,Shortest remaining charge,143,21,0,151.39199999999926,28.8
+OSL_1,28.8,1.2,Expected benefit,143,21,0,151.39199999999926,28.8
+OSL_2,7.2,0.8,"First-come, first-served",37,2,1,3.048,7.2
+OSL_2,7.2,0.8,Earliest estimated departure,37,1,0,1.008,7.2
+OSL_2,7.2,0.8,Shortest remaining charge,37,1,0,1.008,7.2
+OSL_2,7.2,0.8,Expected benefit,37,1,0,1.008,7.2
+OSL_2,14.4,0.8,"First-come, first-served",37,1,0,1.008,14.4
+OSL_2,14.4,0.8,Earliest estimated departure,37,1,0,1.008,14.4
+OSL_2,14.4,0.8,Shortest remaining charge,37,1,0,1.008,14.4
+OSL_2,14.4,0.8,Expected benefit,37,1,0,1.008,14.4
+OSL_2,21.6,0.8,"First-come, first-served",37,1,0,1.008,14.4
+OSL_2,21.6,0.8,Earliest estimated departure,37,1,0,1.008,14.4
+OSL_2,21.6,0.8,Shortest remaining charge,37,1,0,1.008,14.4
+OSL_2,21.6,0.8,Expected benefit,37,1,0,1.008,14.4
+OSL_2,28.8,0.8,"First-come, first-served",37,1,0,1.008,14.4
+OSL_2,28.8,0.8,Earliest estimated departure,37,1,0,1.008,14.4
+OSL_2,28.8,0.8,Shortest remaining charge,37,1,0,1.008,14.4
+OSL_2,28.8,0.8,Expected benefit,37,1,0,1.008,14.4
+OSL_2,7.2,1.0,"First-come, first-served",37,5,1,5.900000000000001,7.2
+OSL_2,7.2,1.0,Earliest estimated departure,37,4,0,3.350000000000001,7.2
+OSL_2,7.2,1.0,Shortest remaining charge,37,4,0,3.350000000000001,7.2
+OSL_2,7.2,1.0,Expected benefit,37,4,0,3.350000000000001,7.2
+OSL_2,14.4,1.0,"First-come, first-served",37,4,0,3.350000000000001,14.4
+OSL_2,14.4,1.0,Earliest estimated departure,37,4,0,3.350000000000001,14.4
+OSL_2,14.4,1.0,Shortest remaining charge,37,4,0,3.350000000000001,14.4
+OSL_2,14.4,1.0,Expected benefit,37,4,0,3.350000000000001,14.4
+OSL_2,21.6,1.0,"First-come, first-served",37,4,0,3.350000000000001,14.4
+OSL_2,21.6,1.0,Earliest estimated departure,37,4,0,3.350000000000001,14.4
+OSL_2,21.6,1.0,Shortest remaining charge,37,4,0,3.350000000000001,14.4
+OSL_2,21.6,1.0,Expected benefit,37,4,0,3.350000000000001,14.4
+OSL_2,28.8,1.0,"First-come, first-served",37,4,0,3.350000000000001,14.4
+OSL_2,28.8,1.0,Earliest estimated departure,37,4,0,3.350000000000001,14.4
+OSL_2,28.8,1.0,Shortest remaining charge,37,4,0,3.350000000000001,14.4
+OSL_2,28.8,1.0,Expected benefit,37,4,0,3.350000000000001,14.4
+OSL_2,7.2,1.2,"First-come, first-served",37,6,1,14.832000000000011,7.2
+OSL_2,7.2,1.2,Earliest estimated departure,37,6,1,16.199999999999953,7.2
+OSL_2,7.2,1.2,Shortest remaining charge,37,6,1,16.199999999999953,7.2
+OSL_2,7.2,1.2,Expected benefit,37,6,1,16.799999999999955,7.2
+OSL_2,14.4,1.2,"First-come, first-served",37,5,0,11.772000000000013,14.4
+OSL_2,14.4,1.2,Earliest estimated departure,37,5,0,11.772000000000013,14.4
+OSL_2,14.4,1.2,Shortest remaining charge,37,5,0,11.772000000000013,14.4
+OSL_2,14.4,1.2,Expected benefit,37,5,0,11.772000000000013,14.4
+OSL_2,21.6,1.2,"First-come, first-served",37,5,0,11.772000000000013,14.4
+OSL_2,21.6,1.2,Earliest estimated departure,37,5,0,11.772000000000013,14.4
+OSL_2,21.6,1.2,Shortest remaining charge,37,5,0,11.772000000000013,14.4
+OSL_2,21.6,1.2,Expected benefit,37,5,0,11.772000000000013,14.4
+OSL_2,28.8,1.2,"First-come, first-served",37,5,0,11.772000000000013,14.4
+OSL_2,28.8,1.2,Earliest estimated departure,37,5,0,11.772000000000013,14.4
+OSL_2,28.8,1.2,Shortest remaining charge,37,5,0,11.772000000000013,14.4
+OSL_2,28.8,1.2,Expected benefit,37,5,0,11.772000000000013,14.4
+OSL_S,7.2,0.8,"First-come, first-served",2938,744,744,4820.608,7.2
+OSL_S,7.2,0.8,Earliest estimated departure,2938,643,643,4432.888,7.2
+OSL_S,7.2,0.8,Shortest remaining charge,2938,262,262,4918.607999999998,7.2
+OSL_S,7.2,0.8,Expected benefit,2938,566,566,4130.015999999999,7.2
+OSL_S,14.4,0.8,"First-come, first-served",2938,101,101,272.85600000000005,14.4
+OSL_S,14.4,0.8,Earliest estimated departure,2938,59,59,122.76800000000003,14.4
+OSL_S,14.4,0.8,Shortest remaining charge,2938,7,7,64.29599999999986,14.4
+OSL_S,14.4,0.8,Expected benefit,2938,25,25,64.64799999999998,14.4
+OSL_S,21.6,0.8,"First-come, first-served",2938,20,20,21.440000000000005,21.6
+OSL_S,21.6,0.8,Earliest estimated departure,2938,8,8,4.208,21.6
+OSL_S,21.6,0.8,Shortest remaining charge,2938,0,0,0.0,21.6
+OSL_S,21.6,0.8,Expected benefit,2938,2,2,0.6640000000000001,21.6
+OSL_S,28.8,0.8,"First-come, first-served",2938,4,4,1.496,28.8
+OSL_S,28.8,0.8,Earliest estimated departure,2938,1,1,0.6000000000000001,28.8
+OSL_S,28.8,0.8,Shortest remaining charge,2938,0,0,0.0,28.8
+OSL_S,28.8,0.8,Expected benefit,2938,1,1,0.6000000000000001,28.8
+OSL_S,7.2,1.0,"First-come, first-served",2938,1089,1089,10449.069999999998,7.2
+OSL_S,7.2,1.0,Earliest estimated departure,2938,1021,1021,10138.019999999999,7.2
+OSL_S,7.2,1.0,Shortest remaining charge,2938,463,463,10831.729999999996,7.2
+OSL_S,7.2,1.0,Expected benefit,2938,925,925,10024.699999999995,7.2
+OSL_S,14.4,1.0,"First-come, first-served",2938,208,208,946.4099999999999,14.4
+OSL_S,14.4,1.0,Earliest estimated departure,2938,138,138,772.3899999999996,14.4
+OSL_S,14.4,1.0,Shortest remaining charge,2938,43,43,583.049999999999,14.4
+OSL_S,14.4,1.0,Expected benefit,2938,102,102,498.69999999999936,14.4
+OSL_S,21.6,1.0,"First-come, first-served",2938,43,43,96.63,21.6
+OSL_S,21.6,1.0,Earliest estimated departure,2938,21,21,39.63000000000001,21.6
+OSL_S,21.6,1.0,Shortest remaining charge,2938,2,2,31.13999999999992,21.6
+OSL_S,21.6,1.0,Expected benefit,2938,8,8,35.82999999999997,21.6
+OSL_S,28.8,1.0,"First-come, first-served",2938,9,9,6.74,28.8
+OSL_S,28.8,1.0,Earliest estimated departure,2938,5,5,3.2,28.8
+OSL_S,28.8,1.0,Shortest remaining charge,2938,0,0,0.0,28.8
+OSL_S,28.8,1.0,Expected benefit,2938,2,2,1.0299999999999994,28.8
+OSL_S,7.2,1.2,"First-come, first-served",2938,1416,1416,17474.723999999995,7.2
+OSL_S,7.2,1.2,Earliest estimated departure,2938,1351,1351,17197.043999999994,7.2
+OSL_S,7.2,1.2,Shortest remaining charge,2938,700,700,18088.859999999993,7.2
+OSL_S,7.2,1.2,Expected benefit,2938,1220,1220,17065.27199999999,7.2
+OSL_S,14.4,1.2,"First-come, first-served",2938,373,373,2725.691999999998,14.4
+OSL_S,14.4,1.2,Earliest estimated departure,2938,265,265,2146.607999999998,14.4
+OSL_S,14.4,1.2,Shortest remaining charge,2938,140,140,2540.3519999999953,14.4
+OSL_S,14.4,1.2,Expected benefit,2938,233,233,2021.3759999999972,14.4
+OSL_S,21.6,1.2,"First-come, first-served",2938,90,90,363.2519999999998,21.6
+OSL_S,21.6,1.2,Earliest estimated departure,2938,53,53,211.4279999999997,21.6
+OSL_S,21.6,1.2,Shortest remaining charge,2938,20,20,172.7759999999992,21.6
+OSL_S,21.6,1.2,Expected benefit,2938,27,27,87.10799999999972,21.6
+OSL_S,28.8,1.2,"First-come, first-served",2938,24,24,45.335999999999984,28.8
+OSL_S,28.8,1.2,Earliest estimated departure,2938,11,11,18.300000000000004,28.8
+OSL_S,28.8,1.2,Shortest remaining charge,2938,1,1,20.939999999999966,28.8
+OSL_S,28.8,1.2,Expected benefit,2938,3,3,14.483999999999936,28.8
+OSL_T,7.2,0.8,"First-come, first-served",1648,474,413,3625.7119999999995,7.2
+OSL_T,7.2,0.8,Earliest estimated departure,1648,408,347,3294.1440000000002,7.2
+OSL_T,7.2,0.8,Shortest remaining charge,1648,275,214,3683.695999999999,7.2
+OSL_T,7.2,0.8,Expected benefit,1648,404,343,3245.12,7.2
+OSL_T,14.4,0.8,"First-come, first-served",1648,176,115,818.328,14.4
+OSL_T,14.4,0.8,Earliest estimated departure,1648,135,74,678.2719999999997,14.4
+OSL_T,14.4,0.8,Shortest remaining charge,1648,87,26,660.3279999999997,14.4
+OSL_T,14.4,0.8,Expected benefit,1648,115,54,581.8639999999998,14.4
+OSL_T,21.6,0.8,"First-come, first-served",1648,96,35,318.2639999999998,21.6
+OSL_T,21.6,0.8,Earliest estimated departure,1648,86,25,288.70399999999984,21.6
+OSL_T,21.6,0.8,Shortest remaining charge,1648,66,5,272.8319999999998,21.6
+OSL_T,21.6,0.8,Expected benefit,1648,71,10,247.2879999999998,21.6
+OSL_T,28.8,0.8,"First-come, first-served",1648,71,10,196.1599999999998,28.8
+OSL_T,28.8,0.8,Earliest estimated departure,1648,68,7,189.10399999999981,28.8
+OSL_T,28.8,0.8,Shortest remaining charge,1648,62,1,196.97599999999983,28.8
+OSL_T,28.8,0.8,Expected benefit,1648,63,2,187.19199999999984,28.8
+OSL_T,7.2,1.0,"First-come, first-served",1648,632,566,6715.119999999998,7.2
+OSL_T,7.2,1.0,Earliest estimated departure,1648,594,528,6418.629999999999,7.2
+OSL_T,7.2,1.0,Shortest remaining charge,1648,399,333,6894.359999999999,7.2
+OSL_T,7.2,1.0,Expected benefit,1648,573,507,6367.119999999998,7.2
+OSL_T,14.4,1.0,"First-come, first-served",1648,250,184,1744.2399999999989,14.4
+OSL_T,14.4,1.0,Earliest estimated departure,1648,186,120,1427.8899999999992,14.4
+OSL_T,14.4,1.0,Shortest remaining charge,1648,142,76,1619.3799999999987,14.4
+OSL_T,14.4,1.0,Expected benefit,1648,161,95,1419.749999999999,14.4
+OSL_T,21.6,1.0,"First-come, first-served",1648,140,74,847.2799999999993,21.6
+OSL_T,21.6,1.0,Earliest estimated departure,1648,106,40,745.2499999999992,21.6
+OSL_T,21.6,1.0,Shortest remaining charge,1648,82,16,733.9899999999993,21.6
+OSL_T,21.6,1.0,Expected benefit,1648,93,27,688.6699999999992,21.6
+OSL_T,28.8,1.0,"First-come, first-served",1648,89,23,552.6799999999992,28.8
+OSL_T,28.8,1.0,Earliest estimated departure,1648,79,13,518.1499999999993,28.8
+OSL_T,28.8,1.0,Shortest remaining charge,1648,71,5,511.73999999999927,28.8
+OSL_T,28.8,1.0,Expected benefit,1648,72,6,520.9299999999992,28.8
+OSL_T,7.2,1.2,"First-come, first-served",1648,790,553,10373.927999999998,7.2
+OSL_T,7.2,1.2,Earliest estimated departure,1648,775,538,10173.227999999997,7.2
+OSL_T,7.2,1.2,Shortest remaining charge,1648,551,314,10715.712,7.2
+OSL_T,7.2,1.2,Expected benefit,1648,758,521,10155.443999999996,7.2
+OSL_T,14.4,1.2,"First-come, first-served",1648,400,163,3231.047999999998,14.4
+OSL_T,14.4,1.2,Earliest estimated departure,1648,346,109,2765.663999999998,14.4
+OSL_T,14.4,1.2,Shortest remaining charge,1648,324,87,3231.7679999999973,14.4
+OSL_T,14.4,1.2,Expected benefit,1648,338,101,2800.3679999999977,14.4
+OSL_T,21.6,1.2,"First-come, first-served",1648,292,55,1626.4079999999985,21.6
+OSL_T,21.6,1.2,Earliest estimated departure,1648,270,33,1444.0319999999983,21.6
+OSL_T,21.6,1.2,Shortest remaining charge,1648,259,22,1465.859999999998,21.6
+OSL_T,21.6,1.2,Expected benefit,1648,263,26,1500.6719999999984,21.6
+OSL_T,28.8,1.2,"First-come, first-served",1648,257,20,1151.7119999999984,28.8
+OSL_T,28.8,1.2,Earliest estimated departure,1648,249,12,1087.5239999999983,28.8
+OSL_T,28.8,1.2,Shortest remaining charge,1648,242,5,1067.8919999999985,28.8
+OSL_T,28.8,1.2,Expected benefit,1648,242,5,1090.2599999999984,28.8
+TRO,7.2,0.8,"First-come, first-served",652,63,56,361.01599999999996,7.2
+TRO,7.2,0.8,Earliest estimated departure,652,53,46,261.79999999999995,7.2
+TRO,7.2,0.8,Shortest remaining charge,652,30,23,304.3039999999998,7.2
+TRO,7.2,0.8,Expected benefit,652,53,46,250.74399999999986,7.2
+TRO,14.4,0.8,"First-come, first-served",652,16,9,82.95999999999992,14.4
+TRO,14.4,0.8,Earliest estimated departure,652,12,5,42.31199999999993,14.4
+TRO,14.4,0.8,Shortest remaining charge,652,7,0,33.151999999999916,14.4
+TRO,14.4,0.8,Expected benefit,652,12,5,46.535999999999945,14.4
+TRO,21.6,0.8,"First-come, first-served",652,8,1,32.24799999999991,21.6
+TRO,21.6,0.8,Earliest estimated departure,652,7,0,28.44799999999992,21.6
+TRO,21.6,0.8,Shortest remaining charge,652,7,0,28.32799999999992,21.6
+TRO,21.6,0.8,Expected benefit,652,8,1,32.991999999999926,21.6
+TRO,28.8,0.8,"First-come, first-served",652,7,0,28.32799999999992,28.8
+TRO,28.8,0.8,Earliest estimated departure,652,7,0,28.32799999999992,28.8
+TRO,28.8,0.8,Shortest remaining charge,652,7,0,28.32799999999992,28.8
+TRO,28.8,0.8,Expected benefit,652,7,0,28.32799999999992,28.8
+TRO,7.2,1.0,"First-come, first-served",652,112,104,900.1399999999996,7.2
+TRO,7.2,1.0,Earliest estimated departure,652,90,82,595.9699999999996,7.2
+TRO,7.2,1.0,Shortest remaining charge,652,65,57,854.1199999999986,7.2
+TRO,7.2,1.0,Expected benefit,652,92,84,706.2799999999992,7.2
+TRO,14.4,1.0,"First-come, first-served",652,25,17,187.61999999999972,14.4
+TRO,14.4,1.0,Earliest estimated departure,652,21,13,110.1499999999998,14.4
+TRO,14.4,1.0,Shortest remaining charge,652,18,10,130.37999999999965,14.4
+TRO,14.4,1.0,Expected benefit,652,18,10,110.92999999999978,14.4
+TRO,21.6,1.0,"First-come, first-served",652,12,4,89.04999999999977,21.6
+TRO,21.6,1.0,Earliest estimated departure,652,8,0,74.60999999999976,21.6
+TRO,21.6,1.0,Shortest remaining charge,652,9,1,75.31999999999974,21.6
+TRO,21.6,1.0,Expected benefit,652,8,0,74.48999999999975,21.6
+TRO,28.8,1.0,"First-come, first-served",652,8,0,74.48999999999975,28.8
+TRO,28.8,1.0,Earliest estimated departure,652,8,0,74.48999999999975,28.8
+TRO,28.8,1.0,Shortest remaining charge,652,8,0,74.48999999999975,28.8
+TRO,28.8,1.0,Expected benefit,652,8,0,74.48999999999975,28.8
+TRO,7.2,1.2,"First-come, first-served",652,166,94,1748.2559999999985,7.2
+TRO,7.2,1.2,Earliest estimated departure,652,167,95,1376.639999999999,7.2
+TRO,7.2,1.2,Shortest remaining charge,652,120,48,1801.0679999999984,7.2
+TRO,7.2,1.2,Expected benefit,652,167,95,1604.867999999998,7.2
+TRO,14.4,1.2,"First-come, first-served",652,84,12,415.97999999999934,14.4
+TRO,14.4,1.2,Earliest estimated departure,652,83,11,314.5199999999993,14.4
+TRO,14.4,1.2,Shortest remaining charge,652,74,2,367.83599999999933,14.4
+TRO,14.4,1.2,Expected benefit,652,76,4,337.1879999999994,14.4
+TRO,21.6,1.2,"First-come, first-served",652,75,3,291.6359999999994,21.6
+TRO,21.6,1.2,Earliest estimated departure,652,74,2,244.70399999999938,21.6
+TRO,21.6,1.2,Shortest remaining charge,652,73,1,263.35199999999935,21.6
+TRO,21.6,1.2,Expected benefit,652,74,2,252.16799999999935,21.6
+TRO,28.8,1.2,"First-come, first-served",652,72,0,246.3839999999994,28.8
+TRO,28.8,1.2,Earliest estimated departure,652,72,0,242.0039999999994,28.8
+TRO,28.8,1.2,Shortest remaining charge,652,72,0,245.81999999999937,28.8
+TRO,28.8,1.2,Expected benefit,652,72,0,242.0039999999994,28.8

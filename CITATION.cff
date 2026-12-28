@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the archived release of this software and the original datasets when using this analysis."
+title: "Expected-Benefit Scheduling for Residential Electric Vehicle Charging Under Uncertain Departure Times and Shared Power Constraints"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Yeasmin"
+    given-names: "Tashida"
+  - family-names: "Haque"
+    given-names: "Rafid Mahmud"
+  - family-names: "Ara"
+    given-names: "Ismot"
+abstract: >-
+  Simulation and analysis software for comparing six scheduling policies on
+  8,643 later arrivals at 11 Norwegian residential charging sites. The code
+  implements paired site resampling, delay sensitivity, component ablations
+  and a linear programme for the minimum attainable energy shortfall.
+keywords:
+  - electric vehicle charging
+  - residential charging
+  - online scheduling
+  - uncertain departures
+  - reproducible research

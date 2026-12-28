@@ -1,0 +1,111 @@
+location,garage_cap_kw,policy,test_sessions,missed_targets,missed_rate_feasible,undelivered_kwh,peak_kw
+ASK,7.2,Expected benefit,1925,405,376,3245.539999999998,7.2
+ASK,14.4,Expected benefit,1925,71,42,336.6899999999997,14.4
+BAR,7.2,Expected benefit,592,11,4,28.049999999999976,7.2
+BAR,14.4,Expected benefit,592,7,0,1.6199999999999966,14.4
+BAR_2,7.2,Expected benefit,310,16,5,83.60999999999979,7.2
+BAR_2,14.4,Expected benefit,310,12,1,39.62999999999991,14.4
+BER,7.2,Expected benefit,96,2,2,3.0600000000000005,7.2
+BER,14.4,Expected benefit,96,0,0,0.0,14.4
+BOD,7.2,Expected benefit,153,16,1,54.09999999999991,7.2
+BOD,14.4,Expected benefit,153,15,0,52.259999999999906,14.4
+KRO,7.2,Expected benefit,149,24,12,193.3269999999997,7.2
+KRO,14.4,Expected benefit,149,15,3,81.89399999999989,14.4
+OSL_1,7.2,Expected benefit,143,17,3,85.29999999999961,7.2
+OSL_1,14.4,Expected benefit,143,14,0,62.49999999999969,14.4
+OSL_2,7.2,Expected benefit,37,4,0,3.350000000000001,7.2
+OSL_2,14.4,Expected benefit,37,4,0,3.350000000000001,14.4
+OSL_S,7.2,Expected benefit,2938,925,925,10024.699999999995,7.2
+OSL_S,14.4,Expected benefit,2938,102,102,498.69999999999936,14.4
+OSL_T,7.2,Expected benefit,1648,573,507,6367.119999999998,7.2
+OSL_T,14.4,Expected benefit,1648,161,95,1419.749999999999,14.4
+TRO,7.2,Expected benefit,652,92,84,706.2799999999992,7.2
+TRO,14.4,Expected benefit,652,18,10,110.92999999999978,14.4
+ASK,7.2,Garage history only,1925,396,367,3361.1199999999976,7.2
+ASK,7.2,All garage arrivals,1925,405,376,3244.4799999999977,7.2
+ASK,7.2,Unconditional probabilities,1925,416,387,3210.189999999998,7.2
+ASK,7.2,Arrival-order ties,1925,405,376,3245.539999999998,7.2
+ASK,14.4,Garage history only,1925,81,52,373.7199999999998,14.4
+ASK,14.4,All garage arrivals,1925,73,44,334.92999999999967,14.4
+ASK,14.4,Unconditional probabilities,1925,72,43,353.1599999999996,14.4
+ASK,14.4,Arrival-order ties,1925,71,42,336.6899999999997,14.4
+BAR,7.2,Garage history only,592,21,14,58.78999999999996,7.2
+BAR,7.2,All garage arrivals,592,12,5,19.82999999999998,7.2
+BAR,7.2,Unconditional probabilities,592,12,5,29.369999999999976,7.2
+BAR,7.2,Arrival-order ties,592,11,4,28.049999999999976,7.2
+BAR,14.4,Garage history only,592,7,0,3.0099999999999967,14.4
+BAR,14.4,All garage arrivals,592,7,0,1.6199999999999966,14.4
+BAR,14.4,Unconditional probabilities,592,7,0,1.6199999999999966,14.4
+BAR,14.4,Arrival-order ties,592,7,0,1.6199999999999966,14.4
+BAR_2,7.2,Garage history only,310,14,3,83.20999999999982,7.2
+BAR_2,7.2,All garage arrivals,310,16,5,83.60999999999979,7.2
+BAR_2,7.2,Unconditional probabilities,310,16,5,84.23999999999978,7.2
+BAR_2,7.2,Arrival-order ties,310,16,5,83.60999999999979,7.2
+BAR_2,14.4,Garage history only,310,11,0,31.029999999999905,14.4
+BAR_2,14.4,All garage arrivals,310,11,0,31.029999999999905,14.4
+BAR_2,14.4,Unconditional probabilities,310,11,0,31.029999999999905,14.4
+BAR_2,14.4,Arrival-order ties,310,12,1,39.62999999999991,14.4
+BER,7.2,Garage history only,96,1,1,2.81,7.2
+BER,7.2,All garage arrivals,96,1,1,2.650000000000001,7.2
+BER,7.2,Unconditional probabilities,96,2,2,3.0600000000000005,7.2
+BER,7.2,Arrival-order ties,96,2,2,3.0600000000000005,7.2
+BER,14.4,Garage history only,96,0,0,0.0,14.4
+BER,14.4,All garage arrivals,96,0,0,0.0,14.4
+BER,14.4,Unconditional probabilities,96,0,0,0.0,14.4
+BER,14.4,Arrival-order ties,96,0,0,0.0,14.4
+BOD,7.2,Garage history only,153,16,1,55.17999999999991,7.2
+BOD,7.2,All garage arrivals,153,15,0,52.259999999999906,7.2
+BOD,7.2,Unconditional probabilities,153,16,1,54.09999999999991,7.2
+BOD,7.2,Arrival-order ties,153,16,1,54.09999999999991,7.2
+BOD,14.4,Garage history only,153,15,0,52.259999999999906,14.4
+BOD,14.4,All garage arrivals,153,15,0,52.259999999999906,14.4
+BOD,14.4,Unconditional probabilities,153,15,0,52.259999999999906,14.4
+BOD,14.4,Arrival-order ties,153,15,0,52.259999999999906,14.4
+KRO,7.2,Garage history only,149,23,11,213.3639999999997,7.2
+KRO,7.2,All garage arrivals,149,24,12,214.55799999999974,7.2
+KRO,7.2,Unconditional probabilities,149,24,12,213.15299999999974,7.2
+KRO,7.2,Arrival-order ties,149,25,13,191.59099999999972,7.2
+KRO,14.4,Garage history only,149,14,2,79.18099999999998,14.4
+KRO,14.4,All garage arrivals,149,16,4,82.13599999999991,14.4
+KRO,14.4,Unconditional probabilities,149,16,4,75.40799999999989,14.4
+KRO,14.4,Arrival-order ties,149,15,3,81.53099999999989,14.4
+OSL_1,7.2,Garage history only,143,19,5,97.09999999999954,7.2
+OSL_1,7.2,All garage arrivals,143,17,3,85.29999999999961,7.2
+OSL_1,7.2,Unconditional probabilities,143,18,4,93.86999999999955,7.2
+OSL_1,7.2,Arrival-order ties,143,17,3,85.29999999999961,7.2
+OSL_1,14.4,Garage history only,143,15,1,64.22999999999962,14.4
+OSL_1,14.4,All garage arrivals,143,14,0,62.49999999999969,14.4
+OSL_1,14.4,Unconditional probabilities,143,14,0,62.49999999999969,14.4
+OSL_1,14.4,Arrival-order ties,143,14,0,62.49999999999969,14.4
+OSL_2,7.2,Garage history only,37,4,0,3.350000000000001,7.2
+OSL_2,7.2,All garage arrivals,37,4,0,3.350000000000001,7.2
+OSL_2,7.2,Unconditional probabilities,37,4,0,3.350000000000001,7.2
+OSL_2,7.2,Arrival-order ties,37,4,0,3.350000000000001,7.2
+OSL_2,14.4,Garage history only,37,4,0,3.350000000000001,14.4
+OSL_2,14.4,All garage arrivals,37,4,0,3.350000000000001,14.4
+OSL_2,14.4,Unconditional probabilities,37,4,0,3.350000000000001,14.4
+OSL_2,14.4,Arrival-order ties,37,4,0,3.350000000000001,14.4
+OSL_S,7.2,Garage history only,2938,823,823,10539.509999999995,7.2
+OSL_S,7.2,All garage arrivals,2938,927,927,9977.349999999995,7.2
+OSL_S,7.2,Unconditional probabilities,2938,874,874,10254.489999999994,7.2
+OSL_S,7.2,Arrival-order ties,2938,925,925,10024.699999999995,7.2
+OSL_S,14.4,Garage history only,2938,111,111,860.7799999999994,14.4
+OSL_S,14.4,All garage arrivals,2938,96,96,474.42999999999944,14.4
+OSL_S,14.4,Unconditional probabilities,2938,89,89,609.5199999999991,14.4
+OSL_S,14.4,Arrival-order ties,2938,102,102,498.69999999999936,14.4
+OSL_T,7.2,Garage history only,1648,570,504,6625.049999999997,7.2
+OSL_T,7.2,All garage arrivals,1648,573,507,6358.3499999999985,7.2
+OSL_T,7.2,Unconditional probabilities,1648,565,499,6480.079999999997,7.2
+OSL_T,7.2,Arrival-order ties,1648,573,507,6367.119999999998,7.2
+OSL_T,14.4,Garage history only,1648,177,111,1574.039999999999,14.4
+OSL_T,14.4,All garage arrivals,1648,161,95,1343.269999999999,14.4
+OSL_T,14.4,Unconditional probabilities,1648,163,97,1432.3599999999988,14.4
+OSL_T,14.4,Arrival-order ties,1648,161,95,1419.749999999999,14.4
+TRO,7.2,Garage history only,652,93,85,851.7799999999993,7.2
+TRO,7.2,All garage arrivals,652,98,90,723.2599999999989,7.2
+TRO,7.2,Unconditional probabilities,652,94,86,761.6399999999986,7.2
+TRO,7.2,Arrival-order ties,652,92,84,706.2799999999992,7.2
+TRO,14.4,Garage history only,652,24,16,174.63999999999967,14.4
+TRO,14.4,All garage arrivals,652,19,11,123.02999999999979,14.4
+TRO,14.4,Unconditional probabilities,652,18,10,108.50999999999976,14.4
+TRO,14.4,Arrival-order ties,652,18,10,110.92999999999978,14.4

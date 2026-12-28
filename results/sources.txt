@@ -1,0 +1,1 @@
+Derived analysis of Åse Lekang Sørensen, Zenodo v2 (2024), doi:10.5281/zenodo.13896176. Overlap source if included: Mendeley Data v1 (2021), doi:10.17632/jbks2rcwyj.1. Both CC BY 4.0. See run_metadata.json for run mode and input checksums.

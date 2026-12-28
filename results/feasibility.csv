@@ -1,0 +1,9 @@
+garage_cap_kw,policy,test_sessions,missed_targets,missed_rate_feasible,rate_infeasible,feasible_miss_pct
+7.2,Earliest estimated departure,8643,2253,2087,166,24.61955880618143
+7.2,Expected benefit,8643,2085,1919,166,22.637725610475403
+7.2,"First-come, first-served",8643,2470,2304,166,27.179426683968384
+7.2,Shortest remaining charge,8643,1233,1067,166,12.587000117966262
+14.4,Earliest estimated departure,8643,514,348,166,4.105225905391058
+14.4,Expected benefit,8643,419,253,166,2.984546419723959
+14.4,"First-come, first-served",8643,707,541,166,6.381974755220007
+14.4,Shortest remaining charge,8643,325,159,166,1.8756635602217766

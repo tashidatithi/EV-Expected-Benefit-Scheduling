@@ -1,0 +1,17 @@
+{
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "matplotlib": "3.10.0",
+  "mode": "raw",
+  "Dataset1_charging_reports.csv": "48c15189e2c1acca7a34d4e3789b1d615ddd091849a9803ae39aee8aec474ed2",
+  "jbks2rcwyj-1.zip": "711662c8833ed45b3d4d6cc14d19726b4e694162d7a071f2939eeffc7286d145",
+  "cross_release_match": "checked",
+  "bootstrap_seed": 42,
+  "bootstrap_samples": 4000,
+  "vehicle_kw": 7.2,
+  "benchmark_run": true,
+  "extras_run": true,
+  "all_listed_claims_match": true
+}

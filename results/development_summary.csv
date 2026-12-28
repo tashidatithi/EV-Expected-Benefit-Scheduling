@@ -1,0 +1,17 @@
+cohort,garage_cap_kw,policy,garages,test_sessions,missed_targets,undelivered_kwh,feasible_misses
+Lower-history garages,7.2,"First-come, first-served",4,373,11,22.05000000000001,10
+Lower-history garages,7.2,Earliest estimated departure,4,373,5,9.809999999999967,4
+Lower-history garages,7.2,Shortest remaining charge,4,373,4,9.049999999999965,3
+Lower-history garages,7.2,Expected benefit,4,373,4,9.049999999999965,3
+Lower-history garages,14.4,"First-come, first-served",4,373,1,0.030000000000003024,0
+Lower-history garages,14.4,Earliest estimated departure,4,373,1,0.030000000000003024,0
+Lower-history garages,14.4,Shortest remaining charge,4,373,1,0.030000000000003024,0
+Lower-history garages,14.4,Expected benefit,4,373,1,0.030000000000003024,0
+Stage 3 garages,7.2,"First-come, first-served",13,1763,97,374.81999999999914,51
+Stage 3 garages,7.2,Earliest estimated departure,13,1763,86,283.0999999999992,40
+Stage 3 garages,7.2,Shortest remaining charge,13,1763,74,323.23999999999893,28
+Stage 3 garages,7.2,Expected benefit,13,1763,80,221.80999999999904,34
+Stage 3 garages,14.4,"First-come, first-served",13,1763,51,38.92999999999943,5
+Stage 3 garages,14.4,Earliest estimated departure,13,1763,48,30.24999999999943,2
+Stage 3 garages,14.4,Shortest remaining charge,13,1763,47,28.919999999999394,1
+Stage 3 garages,14.4,Expected benefit,13,1763,49,34.5999999999994,3
